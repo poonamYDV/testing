@@ -6,6 +6,7 @@ function App  () {
    console.log(name);
   return (
     <div>
+      <p>hello react</p>
     </div>
   );
 }
